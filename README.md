@@ -38,7 +38,7 @@ Exana is built on a robust technological foundation:
 1. Clone the repository:
 
    ```
-   git clone https://github.com/Abolax123/exana.git
+   git clone https://github.com/Exana-Org/exana.git
    cd exana
    ```
 
